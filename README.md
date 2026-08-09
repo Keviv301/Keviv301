@@ -66,8 +66,8 @@
 ### 📊 GitHub Stats & Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Keviv301&show_icons=true&theme=tokyonight&hide_border=true" alt="Vivek's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keviv301&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Keviv301&show_icons=true&theme=tokyonight />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keviv301&layout=compact&theme=tokyonight  />
 </p>
 
 <p align="center">
